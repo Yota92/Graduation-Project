@@ -1,0 +1,13 @@
+﻿chatboot_py/venv/
+chatboot_py/__pycache__/
+chatboot_py/core/__pycache__/
+chatboot_py/indexes/
+chatboot_py/models/
+chatboot_py/eval_runs/
+chatboot_py/.smoke_indexes/
+*.pyc
+__pycache__/
+.env
+.streamlit/secrets.toml
+chatboot_py/indexes_smoke_local/
+chatboot_py/.smoke_indexes/
